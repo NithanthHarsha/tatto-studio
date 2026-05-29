@@ -92,7 +92,7 @@ export default function Artists() {
                     <img 
                       src={artist.portrait} 
                       alt={artist.name} 
-                      className="w-full h-full object-cover grayscale group-hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"
+                      className="w-full h-full object-cover md:grayscale grayscale-0 group-hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"
                     />
                     {/* Subtle soft white shadow leak */}
                     <div className="absolute inset-0 bg-gradient-to-t from-white/10 to-transparent opacity-50 pointer-events-none" />

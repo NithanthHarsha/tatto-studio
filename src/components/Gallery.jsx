@@ -132,7 +132,7 @@ export default function Gallery() {
                 <img
                   src={item.img}
                   alt={item.title}
-                  className="w-full h-full object-cover grayscale brightness-95 group-hover:grayscale-0 group-hover:brightness-[0.9] group-hover:scale-103 transition-all duration-700 ease-in-out"
+                  className="w-full h-full object-cover md:grayscale grayscale-0 brightness-95 group-hover:grayscale-0 group-hover:brightness-[0.9] group-hover:scale-103 transition-all duration-700 ease-in-out"
                 />
 
                 {/* Dark overlay that disappears on hover */}

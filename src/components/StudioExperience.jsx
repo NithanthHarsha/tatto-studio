@@ -69,7 +69,7 @@ export default function StudioExperience() {
               <img 
                 src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?q=80&w=2000" 
                 alt="Luxury Studio Interior Lounge" 
-                className="w-full h-full object-cover grayscale brightness-95 contrast-105 hover:grayscale-0 hover:scale-103 transition-all duration-700 ease-in-out"
+                className="w-full h-full object-cover md:grayscale grayscale-0 brightness-95 contrast-105 hover:grayscale-0 hover:scale-103 transition-all duration-700 ease-in-out"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-white/30 to-transparent" />
             </motion.div>
@@ -91,7 +91,7 @@ export default function StudioExperience() {
               <img 
                 src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=1000" 
                 alt="Studio Leather Seating Details" 
-                className="w-full h-full object-cover grayscale brightness-90 hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"
+                className="w-full h-full object-cover md:grayscale grayscale-0 brightness-90 hover:grayscale-0 hover:scale-105 transition-all duration-700 ease-in-out"
               />
               <div className="absolute inset-0 bg-zinc-950/5" />
             </motion.div>
