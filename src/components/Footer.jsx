@@ -194,7 +194,7 @@ export default function Footer() {
             </div>
 
             {/* Matted Gallery Frame displaying Google Maps */}
-            <div className="relative w-full h-[300px] lg:h-full lg:min-h-[280px]">
+            <div className="relative w-full h-[320px] sm:h-[380px] lg:h-[450px]">
               {/* Parallax background gold shadow frame */}
               <div className="absolute -inset-0.5 border border-gold-400/40 -translate-x-2.5 translate-y-2.5 pointer-events-none rounded-sm z-0" />
               
@@ -209,7 +209,7 @@ export default function Footer() {
                     allowFullScreen=""
                     loading="lazy"
                     referrerPolicy="no-referrer-when-downgrade"
-                    className="w-full h-full grayscale contrast-110 opacity-90 hover:grayscale-0 hover:opacity-100 transition-all duration-700 ease-in-out"
+                    className="w-full h-full opacity-100 transition-opacity duration-300"
                   />
                 </div>
                 
